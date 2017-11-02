@@ -52,6 +52,7 @@
 - @vondersc
 
 - @dependencyinjection81
+- @AlexandrosKontzidis
 </details>
 
 <details>
