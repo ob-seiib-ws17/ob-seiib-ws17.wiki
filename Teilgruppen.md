@@ -28,6 +28,8 @@
 - @Anja-Wolf
 - @simonzellner
 - @FabiGitHub
+- @magutma
+- @mbRyan94
 </details>
 
 <details>
