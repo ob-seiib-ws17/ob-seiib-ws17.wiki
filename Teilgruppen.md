@@ -30,6 +30,7 @@
 - @FabiGitHub
 - @magutma
 - @mbRyan94
+- @Jowi2k
 </details>
 
 <details>
