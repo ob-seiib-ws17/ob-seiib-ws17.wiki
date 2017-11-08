@@ -14,7 +14,7 @@ Ein Issue kann verschiedene Dinge enthalten:
 
 1. Lesen Sie das Issue.
 2. Wenn Sie etwas nicht verstehen, schreiben Sie dort einen Kommentar und weisen Sie es dem Ersteller des Issues zu (vermutlich der für Sie zuständige Tutor). Er wird das dann beantworten und wieder Ihnen zuweisen.
-3. Wenn es eine Kleinigkeit ist, verbessern Sie es umgehend um trotzdem den Schein zu bekommen.
+3. Wenn es eine Kleinigkeit ist, verbessern Sie es **innerhalb von einer Woche nach Erstellung des Issues** um trotzdem den Schein zu bekommen.
 4. Committen Sie den Fix und erwähnen Sie in der Commit-Message die Nummer des Issues mit einem `#` davor, also z.B.
     ````
     Zahl aufgeteilt #2
